@@ -1,0 +1,121 @@
+        /* Gaya Dasar */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #121212; /* Latar Belakang Gelap */
+            color: #e0e0e0; /* Teks Abu-abu Terang */
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        header, main, footer {
+            max-width: 900px;
+            margin: 20px auto;
+            padding: 0 15px;
+        }
+
+        /* Header dan Navigasi */
+        .navbar h1 {
+            color: #4CAF50; /* Hijau Stabilo/Glow */
+            text-align: center;
+            margin-bottom: 5px;
+            text-shadow: 0 0 10px rgba(76, 175, 80, 0.8); /* Efek Glow */
+        }
+        .joki-perjam h2 {
+            color: #FFA07A; /* Salmon Terang untuk highlight */
+            text-align: center;
+        }
+        .joki-perjam p {
+            text-align: center;
+            margin: 5px 0;
+        }
+        .note {
+            color: #e0e0e0; 
+            font-size: 0.9em;
+            font-style: italic;
+            margin-top: 15px;
+        }
+
+        /* Kotak Produk */
+        .product-box {
+            background-color: #1e1e1e; /* Kotak Lebih Gelap */
+            padding: 20px;
+            margin-bottom: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 15px rgba(76, 175, 80, 0.3); /* Glow Tipis di Kotak */
+        }
+
+        .box-title {
+            color: white;
+            border-bottom: 2px solid #4CAF50;
+            padding-bottom: 10px;
+            margin-bottom: 0; /* Ubah margin-bottom jadi 0 agar dekat dengan list saat tertutup */
+            text-align: center;
+            cursor: pointer; /* Menandakan bahwa judul bisa diklik */
+        }
+
+        /* List Harga dan Item */
+        .price-list {
+            /* Trik agar kotak tertutup secara default */
+            max-height: 0; 
+            overflow: hidden;
+            transition: max-height 0.5s ease-out; /* Animasi tertutup */
+            padding-top: 15px; /* Tambahkan padding agar ada jarak saat terbuka */
+        }
+
+        .product-box.open .price-list {
+            max-height: 3000px; /* Nilai besar agar semua konten terlihat saat 'open' */
+            transition: max-height 0.5s ease-in; /* Animasi terbuka */
+        }
+
+        .price-list .item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 0;
+            border-bottom: 1px dashed #333;
+        }
+
+        .price-list .item:last-child {
+            border-bottom: none;
+        }
+
+        .range {
+            flex-basis: 35%;
+            font-weight: bold;
+        }
+
+        .price {
+            flex-basis: 35%;
+            color: #4CAF50;
+        }
+
+        /* Tombol Order (Hijau) */
+        .order-btn {
+            flex-basis: 25%;
+            background-color: #4CAF50; /* Hijau */
+            color: #121212;
+            border: none;
+            padding: 8px 12px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: background-color 0.3s, transform 0.1s;
+        }
+
+        .order-btn:hover {
+            background-color: #66BB6A; /* Hijau Lebih Terang saat di hover */
+            transform: scale(1.05);
+        }
+
+        /* PERINGATAN (Footer) */
+        .warning-section {
+            background-color: #331f1f; /* Latar Merah Gelap */
+            color: #FF6347; /* Teks Merah Terang/Tomato */
+            padding: 15px;
+            border-radius: 5px;
+            text-align: center;
+            font-weight: bold;
+            margin-top: 40px;
+            border: 1px solid #FF6347;
+        }
